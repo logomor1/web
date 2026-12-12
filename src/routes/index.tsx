@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import logo from "@/assets/lego-logo.png.asset.json";
+import logo from "@/assets/lego-logo.png";
 import { BanksSection } from "@/components/BanksSection";
 import { ContactForm, WHATSAPP_NUMBER, whatsappLink } from "@/components/ContactForm";
 import { MortgageCalculator } from "@/components/MortgageCalculator";
@@ -89,7 +89,7 @@ function Index() {
       <header className="sticky top-0 z-20 border-b border-border bg-background/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
           <img
-            src={logo.url}
+            src={logo}
             alt="לגו משכנתאות"
             width={850}
             height={385}
@@ -259,7 +259,7 @@ function Index() {
       <footer className="relative overflow-hidden border-t border-border bg-card">
         <div className="mx-auto grid max-w-6xl gap-8 px-5 pt-12 pb-24 md:grid-cols-3">
           <img
-            src={logo.url}
+            src={logo}
             alt="לגו משכנתאות"
             width={850}
             height={385}

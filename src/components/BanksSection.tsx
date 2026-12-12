@@ -1,19 +1,19 @@
-import beinleumi from "@/assets/banks/bank-beinleumi.png.asset.json";
-import discount from "@/assets/banks/bank-discount.png.asset.json";
-import hapoalim from "@/assets/banks/bank-hapoalim.png.asset.json";
-import jerusalem from "@/assets/banks/bank-jerusalem.png.asset.json";
-import leumi from "@/assets/banks/bank-leumi.png.asset.json";
-import mercantile from "@/assets/banks/bank-mercantile.png.asset.json";
-import mizrahi from "@/assets/banks/bank-mizrahi-tefahot.png.asset.json";
+import beinleumi from "@/assets/banks/bank-beinleumi.png";
+import discount from "@/assets/banks/bank-discount.png";
+import hapoalim from "@/assets/banks/bank-hapoalim.png";
+import jerusalem from "@/assets/banks/bank-jerusalem.png";
+import leumi from "@/assets/banks/bank-leumi.png";
+import mercantile from "@/assets/banks/bank-mercantile.png";
+import mizrahi from "@/assets/banks/bank-mizrahi-tefahot.png";
 
 const BANKS = [
-  { name: "בנק הפועלים", src: hapoalim.url, width: 500, height: 83 },
-  { name: "בנק לאומי", src: leumi.url, width: 500, height: 492 },
-  { name: "מזרחי טפחות", src: mizrahi.url, width: 500, height: 190 },
-  { name: "בנק דיסקונט", src: discount.url, width: 500, height: 182 },
-  { name: "הבנק הבינלאומי", src: beinleumi.url, width: 500, height: 88 },
-  { name: "בנק מרכנתיל", src: mercantile.url, width: 500, height: 213 },
-  { name: "בנק ירושלים", src: jerusalem.url, width: 500, height: 100 },
+  { name: "בנק הפועלים", src: hapoalim, width: 500, height: 83 },
+  { name: "בנק לאומי", src: leumi, width: 500, height: 492 },
+  { name: "מזרחי טפחות", src: mizrahi, width: 500, height: 190 },
+  { name: "בנק דיסקונט", src: discount, width: 500, height: 182 },
+  { name: "הבנק הבינלאומי", src: beinleumi, width: 500, height: 88 },
+  { name: "בנק מרכנתיל", src: mercantile, width: 500, height: 213 },
+  { name: "בנק ירושלים", src: jerusalem, width: 500, height: 100 },
 ] as const;
 
 export function BanksSection() {
